@@ -1,0 +1,45 @@
+:root.dark {
+  /* Richer dark theme with gradients and higher contrast accents */
+  --bg: linear-gradient(160deg, #0a0f1f 0%, #0e1530 45%, #0a1228 100%);
+  --text: #e8ecf3;
+  --muted: #9fb0c9;
+  --card: transparent; /* surfaces will have their own gradients */
+  --btn: #10b981; /* emerald */
+  --btn-hover: #059669;
+}
+
+/* Editor dark surface and controls */
+.editor-dark .ql-container.ql-snow {
+  background: linear-gradient(180deg, rgba(18,27,54,0.95) 0%, rgba(13,22,44,0.95) 100%);
+  color: var(--text);
+  border-color: #22304a;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.03);
+}
+
+.editor-dark .ql-toolbar.ql-snow {
+  background: linear-gradient(180deg, rgba(23,33,66,0.9) 0%, rgba(17,28,57,0.9) 100%);
+  border-color: #22304a;
+  box-shadow: 0 1px 0 rgba(255,255,255,0.04);
+}
+
+.editor-dark .ql-toolbar .ql-picker-label,
+.editor-dark .ql-toolbar .ql-stroke,
+.editor-dark .ql-toolbar .ql-fill {
+  color: var(--text);
+  stroke: var(--text);
+}
+
+.editor-dark .ql-toolbar .ql-picker-options {
+  background: linear-gradient(180deg, rgba(23,33,66,0.98) 0%, rgba(17,28,57,0.98) 100%);
+  border-color: #22304a;
+}
+
+/* Preview dark surface */
+.preview-dark {
+  background: linear-gradient(180deg, rgba(18,27,54,0.94) 0%, rgba(13,22,44,0.94) 100%);
+  color: var(--text);
+  border: 1px solid #22304a;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+}
+
+

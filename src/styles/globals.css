@@ -1,0 +1,162 @@
+:root {
+  --bg: linear-gradient(135deg, #eef2f3 0%, #8ec5fc 100%);
+  --text: #0f172a;
+  --muted: #475569;
+  --card: #ffffff;
+  --btn: #0ea5e9;
+  --btn-hover: #0284c7;
+}
+
+/* Prevent padding from causing overflow beyond viewport */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+/* Force gradient on the entire document, overriding scaffold defaults */
+html {
+  background: var(--bg) !important;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: var(--bg) !important;
+  min-height: 100vh;
+}
+
+/* Ensure root spans full width */
+#root {
+  width: 100%;
+  background: transparent !important;
+}
+
+/* Override Vite scaffold centering to allow normal document flow */
+body {
+  display: block;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+  padding: 32px 16px 64px;
+  box-sizing: border-box;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+h1 {
+  margin: 0;
+}
+
+.editor-section {
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.1);
+  overflow: visible;
+}
+
+.editor-toolbar-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.editor-wrapper .ql-container {
+  min-height: 200px;
+}
+
+/* If toolbar contents overflow on small screens, allow horizontal scroll instead of clipping */
+.ql-toolbar.ql-snow {
+}
+
+/* Improve dropdown visibility and size */
+.ql-toolbar .ql-picker.ql-expanded .ql-picker-options {
+  z-index: 10000;
+  max-height: 50vh;
+  overflow-y: auto;
+}
+
+/* Increase toolbar height when a dropdown is open by flowing options inside toolbar */
+.ql-toolbar .ql-picker.ql-expanded { 
+  padding-bottom: 8px;
+}
+.ql-toolbar .ql-picker.ql-expanded .ql-picker-options {
+  /* Use default positioning; ensure visibility and white background */
+  display: block;
+  background: #ffffff;
+}
+
+/* Ensure a comfortable base height */
+.ql-toolbar.ql-snow {
+  min-height: 44px;
+}
+
+/* Ensure images and blocks do not overflow container */
+img, video, canvas, svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.editor-meta-row {
+  display: flex;
+  justify-content: flex-end;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.counter {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.preview-section {
+  margin-top: 24px;
+}
+
+.section-title {
+  margin: 0 0 8px 0;
+}
+
+.preview-box {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+  min-height: 120px;
+}
+
+.btn {
+  background: var(--btn);
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--btn-hover);
+}
+
+@media (max-width: 640px) {
+  .app-container { padding: 16px 12px 40px; }
+}
+
+
